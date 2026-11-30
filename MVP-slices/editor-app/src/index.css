@@ -1,0 +1,227 @@
+:root {
+  --bg-primary: #1e1e1e;
+  --bg-secondary: #252526;
+  --bg-tertiary: #333333;
+  --text-primary: #cccccc;
+  --text-secondary: #969696;
+  --accent: #0e639c;
+  --border: #3c3c3c;
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  overflow: hidden;
+}
+
+.app-root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-menu {
+  height: 35px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 13px;
+}
+
+.top-menu-item {
+  padding: 5px 10px;
+  cursor: pointer;
+  color: var(--text-primary);
+}
+
+.top-menu-item:hover {
+  background-color: var(--bg-tertiary);
+  border-radius: 3px;
+}
+
+.workspace-content {
+  flex: 1;
+  overflow: hidden;
+}
+
+.pane {
+  height: 100%;
+  background-color: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.pane-header {
+  height: 30px;
+  background-color: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.pane-content {
+  flex: 1;
+  padding: 10px;
+  overflow: auto;
+}
+
+.hierarchy-tree {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 13px;
+}
+
+.hierarchy-actions {
+  display: flex;
+  gap: 4px;
+  padding: 4px 4px 8px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.hierarchy-action-button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hierarchy-action-button:hover:not(:disabled) {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.hierarchy-action-button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.hierarchy-row {
+  width: 100%;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hierarchy-row:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.hierarchy-row.selected {
+  background-color: rgba(14, 99, 156, 0.32);
+  color: #ffffff;
+}
+
+.hierarchy-toggle {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  flex: 0 0 16px;
+}
+
+.hierarchy-spacer {
+  width: 14px;
+  height: 14px;
+}
+
+.hierarchy-class-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+  flex: 0 0 10px;
+}
+
+.hierarchy-graph-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background-color: #BFC7D5;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+  flex: 0 0 10px;
+}
+
+.hierarchy-property-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background-color: #7CC7B2;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+  flex: 0 0 10px;
+}
+
+.hierarchy-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Tabs */
+.tabs-header {
+  display: flex;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.tab {
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  border-right: 1px solid var(--border);
+  color: var(--text-secondary);
+  background-color: var(--bg-tertiary);
+}
+
+.tab.active {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border-top: 1px solid var(--accent);
+}
+
+/* Allotment overrides for dark theme */
+.sash-module_sash__h-o18 {
+  --sash-size: 4px !important;
+}
+
+.sash-module_sash__h-o18:hover, .sash-module_sash__h-o18.sash-module_active__D1x8f {
+  background-color: var(--accent) !important;
+}

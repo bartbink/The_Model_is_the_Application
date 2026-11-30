@@ -1,0 +1,26 @@
+@base <https://w3c/eu/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix vann: <http://purl.org/vocab/vann/>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix schema: <http://schema.org/>.
+@prefix webuild: <https://w3c/eu/vocab#>.
+
+<https://example.org/ns/instance/ExampleClass> a rdfs:Class;
+    rdfs:label "Example Class".
+<graphs/vocab> a owl:Ontology;
+    owl:versionInfo "0.1.0";
+    vann:preferredNamespacePrefix "webuild";
+    vann:preferredNamespaceUri "https://w3c/eu/vocab#";
+    dct:license <https://spdx.org/licenses/MIT.html>;
+    dct:title "The Model is the Application Ontology";
+    dct:description "The Model is the Application Ontology defines the semantic foundation for a data-centric, model-driven platform in which applications are derived from formal information models rather than hard-coded software structures. The ontology describes the core concepts, relationships, constraints, and application profiles needed to treat data as self-describing, durable, and independent of any single application.\n\nAt its centre is a Core Information Model expressed in RDF(S) and SHACL. This model captures domain meaning through a pure faceted classification approach, where entities are classified across multiple orthogonal dimensions instead of being forced into a single inheritance hierarchy. Application-specific tools such as IDEF0, REA, and GARM are represented as profiles: constrained, purpose-specific projections of the same underlying model. The specification explicitly describes this platform as one where the data model “is” the software, and where screens, validation rules, workflows, and reports exist because the model defines them.";
+    dct:abstract "This ontology provides the semantic and structural foundation for a Data-Centric Model-Driven Platform based on the principle that the model is the application. It defines a Core Information Model in RDF(S) and SHACL, supported by a pure faceted classification structure in which concepts are described through independent dimensions such as temporality, materiality, multiplicity, and origin or status.\n\nThe ontology is designed to separate durable domain meaning from disposable application code. Rather than embedding semantics in user interfaces, database schemas, or business logic, the platform represents concepts, relationships, validation rules, mappings, and application constraints directly in graph-based models. Application Profiles provide discipline-specific projections of the core model, selecting relevant classes and properties, narrowing constraints, and adding presentation metadata without contradicting or duplicating the core semantics.\n\nThe initial scope includes support for process modelling with IDEF0, economic transaction modelling with REA, and systems engineering concepts based on GARM. The ontology is extensible by design: new applications are created by extending the core information model and defining corresponding profiles. Through RDF(S), SHACL, SPARQL, named graphs, and graph-native persistence, the ontology enables self-describing, interoperable, and application-independent data that can outlive individual software implementations. The specification frames applications as “disposable projections of the model” and describes profiles as machine-readable projections that select, constrain, and annotate the core model for specific use cases.";
+    dct:modified "2026-04-30"^^xsd:date;
+    dct:creator "Bart Bink";
+    dct:contributor "WEBUILD";
+    dct:downloadURL <https://braindex.nl/ontology.ttl>;
+    schema:creativeWorkStatus "Review".

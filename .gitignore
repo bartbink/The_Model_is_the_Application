@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+/Archive.zip
+/MVP-slices/0-ADRs/ontology-editor-adr-pack.zip

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="760" viewBox="0 0 920 760">
+  <rect width="100%" height="100%" fill="white"/>
+  <style>
+    .title { font: 700 20px Arial, sans-serif; fill: #222; }
+    .label { font: 14px Arial, sans-serif; fill: #111; }
+    .small { font: 12px Arial, sans-serif; fill: #333; }
+    .tiny { font: 11px Arial, sans-serif; fill: #333; }
+  </style>
+
+  <text x="30" y="35" class="title">Express-G MVP Shape Library</text>
+
+  <!-- A -->
+  <text x="30" y="72" class="small">A. XSD Datatype Box</text>
+  <rect x="30" y="88" width="170" height="58" fill="#C6EFCE" stroke="#006100" stroke-width="2"/>
+  <line x1="162" y1="88" x2="162" y2="146" stroke="#006100" stroke-width="2"/>
+  <text x="96" y="122" text-anchor="middle" class="label" stroke="#006100">xsd:datatype</text>
+
+  <!-- B -->
+  <text x="250" y="72" class="small">B. Datatype Box</text>
+  <rect x="250" y="88" width="170" height="58" fill="#C6EFCE" stroke="#006100" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="335" y="122" text-anchor="middle" class="label" stroke="#006100">data_type</text>
+
+  <!-- C -->
+  <text x="470" y="72" class="small">C. Schema Reference rdfs:class Box</text>
+  <rect x="470" y="88" width="196" height="58" fill="#FFC7CE" stroke="#9C0006" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="470" y="101" width="196" height="32" rx="16" ry="16" fill="#FFC7CE" stroke="#9C0006" stroke-width="2"/>
+  <text x="568" y="122" text-anchor="middle" class="label" stroke="#9C0006">schema_reference.rdfs:class</text>
+
+  <!-- D -->
+  <text x="30" y="210" class="small">D. rdfs:class Box</text>
+  <rect x="30" y="226" width="170" height="58" fill="#FFEB9C" stroke="#9C5700" stroke-width="2"/>
+  <text x="115" y="262" text-anchor="middle" class="label" stroke="#9C5700">rdfs:class</text>
+
+  <!-- E -->
+  <text x="250" y="210" class="small">E. Page Reference rdfs:class Pill</text>
+  <rect x="250" y="241" width="180" height="32" rx="13" ry="13" fill="#D8D8D8" stroke="#7F7F7F" stroke-width="1.5"/>
+  <text x="340" y="260" text-anchor="middle" class="label" stroke="#7F7F7F">page_reference.rdfs:class</text>
+
+  <!-- F -->
+  <text x="30" y="340" class="small">F. RDF Property Connector</text>
+  <line x1="30" y1="398" x2="195" y2="398" stroke="#000" stroke-width="2"/>
+  <circle cx="195" cy="398" r="6" fill="#FFFFFF" stroke="#333" stroke-width="2"/>
+  <text x="112" y="384" text-anchor="middle" class="label">rdf:property [1:1]</text>
+
+  <!-- G -->
+  <text x="250" y="340" class="small">G. rdfs:subClassOf Connector</text>
+  <line x1="250" y1="396" x2="430" y2="396" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <line x1="340" y1="396" x2="340" y2="480" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <line x1="340" y1="480" x2="430" y2="480" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="430" cy="396" r="7" fill="#FFFFFF" stroke="#000" stroke-width="3"/>
+  <circle cx="430" cy="480" r="7" fill="#FFFFFF" stroke="#000" stroke-width="3"/>
+  <text x="306" y="430" text-anchor="middle" class="label">1</text>
+  <text x="340" y="518" text-anchor="middle" class="label">rdfs:subClassOf</text>
+
+  <!-- state overlays -->
+  <text x="30" y="585" class="small">State overlays</text>
+
+  <rect x="30" y="608" width="170" height="58" fill="#FFEB9C" stroke="#9C5700" stroke-width="2"/>
+  <rect x="25" y="602" width="180" height="70" fill="none" stroke="#2f80ed" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="115" y="642" text-anchor="middle" class="label" stroke="#9C5700">selected class</text>
+
+  <rect x="250" y="606" width="196" height="58" fill="#FFC7CE" stroke="#9C0006" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="250" y="619" width="196" height="32" rx="16" ry="16" fill="#FFC7CE" stroke="#9C0006" stroke-width="2"/>
+  <rect x="246" y="602" width="204" height="66" fill="none" stroke="#9C0006" stroke-width="2"/>
+  <text x="348" y="642" text-anchor="middle" class="label" stroke="#9C0006">invalid schema reference</text>
+
+  <rect x="500" y="620" width="180" height="26" rx="13" ry="13" fill="#D8D8D8" fill-opacity="0.65" stroke="#7F7F7F" stroke-width="1.5"/>
+  <text x="590" y="637" text-anchor="middle" class="label" stroke="#7F7F7F">read-only page reference</text>
+
+  <text x="30" y="715" class="tiny">• Property = single thin line with one lollipop end.</text>
+  <text x="30" y="735" class="tiny">• Subclass = thick forked connector.</text>
+</svg>
